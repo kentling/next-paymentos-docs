@@ -1,9 +1,11 @@
-# Next PaymentOS MCP Docs
+# Nextrail MCP Docs
 
-Mintlify documentation for the Next PaymentOS MCP. Bilingual (English + 简体中文).
+Mintlify documentation for the Nextrail MCP. Bilingual (English + 简体中文).
 
 - Config: `docs.json`
-- Site name: Next PaymentOS MCP
+- Site name: Nextrail MCP
+- Live MCP endpoint: `https://nextrail.ai/api/mcp`
+- Website / Waitlist: `https://nextrail.ai/#waitlist`
 - Deployed by Mintlify from this repository.
 
 ## Develop locally
