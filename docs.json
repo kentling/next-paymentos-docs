@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Next PaymentOS MCP",
+  "name": "Nextrail MCP",
   "colors": {
     "primary": "#2ec38a",
     "light": "#0f9d63",
@@ -12,7 +12,10 @@
     "pages": [
       {
         "group": "MCP",
-        "pages": ["mcp/introduction", "mcp/features"]
+        "pages": [
+          "mcp/introduction",
+          "mcp/features"
+        ]
       },
       {
         "group": "Connect a client",
@@ -27,7 +30,10 @@
       },
       {
         "group": "Manage access",
-        "pages": ["mcp/security", "mcp/revoke"]
+        "pages": [
+          "mcp/security",
+          "mcp/revoke"
+        ]
       },
       {
         "group": "简体中文",
@@ -52,12 +58,15 @@
   },
   "navbar": {
     "links": [
-      { "label": "Website", "href": "https://next-paymentos.vercel.app" }
+      {
+        "label": "Website",
+        "href": "https://nextrail.ai/"
+      }
     ],
     "primary": {
       "type": "button",
-      "label": "MCP Settings",
-      "href": "https://next-paymentos.vercel.app/settings/mcp.html"
+      "label": "Request access",
+      "href": "https://nextrail.ai/#waitlist"
     }
   }
 }
